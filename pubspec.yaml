@@ -1,0 +1,24 @@
+name: lab04_magic_8_ball
+description: Bài thực hành Flutter của Phan Thanh Tâm (23IT245).
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  material_ui: ^1.12.0
+  flutter:
+    sdk: flutter
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/ball.png
+
